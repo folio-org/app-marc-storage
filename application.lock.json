@@ -1,12 +1,12 @@
 {
-  "id" : "app-marc-storage-1.1.0-SNAPSHOT.100200000010934",
+  "id" : "app-marc-storage-1.1.0-SNAPSHOT.100200000010935",
   "name" : "app-marc-storage",
-  "version" : "1.1.0-SNAPSHOT.100200000010934",
+  "version" : "1.1.0-SNAPSHOT.100200000010935",
   "description" : "MARC Storage Application",
   "modules" : [ {
-    "id" : "mod-source-record-storage-6.1.0-SNAPSHOT.2359",
+    "id" : "mod-source-record-storage-6.1.0-SNAPSHOT.2362",
     "name" : "mod-source-record-storage",
-    "version" : "6.1.0-SNAPSHOT.2359"
+    "version" : "6.1.0-SNAPSHOT.2362"
   }, {
     "id" : "mod-record-specifications-3.1.0-SNAPSHOT.2250",
     "name" : "mod-record-specifications",
@@ -19,7 +19,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-source-record-storage-6.1.0-SNAPSHOT.2359",
+    "id" : "mod-source-record-storage-6.1.0-SNAPSHOT.2362",
     "name" : "Source Record Storage Module",
     "provides" : [ {
       "id" : "source-storage-snapshots",
@@ -320,7 +320,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-source-record-storage:6.1.0-SNAPSHOT.2359",
+      "dockerImage" : "folioci/mod-source-record-storage:6.1.0-SNAPSHOT.2362",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
