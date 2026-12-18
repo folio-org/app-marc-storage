@@ -1,16 +1,16 @@
 {
-  "id" : "app-marc-storage-1.1.0-SNAPSHOT.100200000010935",
+  "id" : "app-marc-storage-1.1.0-SNAPSHOT.100200000010940",
   "name" : "app-marc-storage",
-  "version" : "1.1.0-SNAPSHOT.100200000010935",
+  "version" : "1.1.0-SNAPSHOT.100200000010940",
   "description" : "MARC Storage Application",
   "modules" : [ {
+    "id" : "mod-record-specifications-3.1.0-SNAPSHOT.2253",
+    "name" : "mod-record-specifications",
+    "version" : "3.1.0-SNAPSHOT.2253"
+  }, {
     "id" : "mod-source-record-storage-6.1.0-SNAPSHOT.2362",
     "name" : "mod-source-record-storage",
     "version" : "6.1.0-SNAPSHOT.2362"
-  }, {
-    "id" : "mod-record-specifications-3.1.0-SNAPSHOT.2250",
-    "name" : "mod-record-specifications",
-    "version" : "3.1.0-SNAPSHOT.2250"
   } ],
   "uiModules" : [ ],
   "dependencies" : [ {
@@ -371,11 +371,11 @@
       }
     }
   }, {
-    "id" : "mod-record-specifications-3.1.0-SNAPSHOT.2250",
+    "id" : "mod-record-specifications-3.1.0-SNAPSHOT.2253",
     "name" : "Record Specifications",
     "provides" : [ {
       "id" : "specification-storage",
-      "version" : "1.0",
+      "version" : "1.1",
       "handlers" : [ {
         "methods" : [ "GET" ],
         "pathPattern" : "/specification-storage/specifications",
@@ -566,10 +566,10 @@
       "permissionName" : "specification-storage.all",
       "displayName" : "Specification Storage - All permissions",
       "description" : "Entire set of permissions needed to manage specifications",
-      "subPermissions" : [ "specification-storage.specifications.collection.get", "specification-storage.specifications.item.get", "specification-storage.specification.rules.collection.get", "specification-storage.specification.rules.item.patch", "specification-storage.specification.fields.collection.get", "specification-storage.specification.fields.item.post", "specification-storage.fields.item.put", "specification-storage.fields.item.delete", "specification-storage.field.subfields.collection.get", "specification-storage.field.subfields.item.post", "specification-storage.field.indicators.collection.get", "specification-storage.field.indicators.item.post", "specification-storage.indicators.item.put", "specification-storage.indicator.indicator-codes.collection.get", "specification-storage.indicator.indicator-codes.item.post", "specification-storage.subfields.item.put", "specification-storage.subfields.item.delete" ]
+      "subPermissions" : [ "specification-storage.specifications.collection.get", "specification-storage.specifications.item.get", "specification-storage.specification.item.sync.execute", "specification-storage.specification.rules.collection.get", "specification-storage.specification.rules.item.patch", "specification-storage.specification.fields.collection.get", "specification-storage.specification.fields.item.post", "specification-storage.fields.item.put", "specification-storage.fields.item.delete", "specification-storage.field.subfields.collection.get", "specification-storage.field.subfields.item.post", "specification-storage.field.indicators.collection.get", "specification-storage.field.indicators.item.post", "specification-storage.indicators.item.put", "specification-storage.indicator.indicator-codes.collection.get", "specification-storage.indicator.indicator-codes.item.post", "specification-storage.indicator-codes.item.put", "specification-storage.indicator-codes.item.delete", "specification-storage.subfields.item.put", "specification-storage.subfields.item.delete" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-record-specifications:3.1.0-SNAPSHOT.2250",
+      "dockerImage" : "folioci/mod-record-specifications:3.1.0-SNAPSHOT.2253",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
